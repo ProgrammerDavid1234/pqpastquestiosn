@@ -1,2 +1,18 @@
+# dependencies
 node_modules/
+
+# env
 .env
+
+# uploads & files
+uploads/
+*.pdf
+*.docx
+
+# logs & temp
+*.log
+*_response*.json
+recent_response.json
+
+# misc
+.DS_Store
